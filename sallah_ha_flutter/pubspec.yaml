@@ -33,12 +33,11 @@ dependencies:
 
   # Multi-Modal Hardware Access (Voice Note, Photo, Video)
   image_picker: ^1.0.7
-  record: ^5.0.5
   audioplayers: ^5.2.1
   path_provider: ^2.1.2
 
   # Utilities & Formatting
-  intl: ^0.18.1
+  intl: ^0.20.2
   uuid: ^4.3.3
   cached_network_image: ^3.3.1
 

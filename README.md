@@ -1,12 +1,32 @@
 # Sallah-Ha (صلّحها) - Home Maintenance & On-Demand Services Platform
 
 [![Sudan Localized](https://img.shields.io/badge/Market-Sudan%20%28Khartoum%20%7C%20Port%20Sudan%29-green.svg)](#)
-[![Flutter](https://img.shields.io/badge/Frontend-Flutter%203.x-blue.svg)](#)
+[![Flutter Web](https://img.shields.io/badge/Frontend-Flutter%203.x%20%28Mobile%20%2B%20Web%29-blue.svg)](#)
 [![Database](https://img.shields.io/badge/Database-PostgreSQL%2015%20%2B%20PostGIS-blue.svg)](#)
 [![Escrow](https://img.shields.io/badge/Payments-Bankak%20%7C%20Ocash%20%7C%20Escrow%20%7C%20COD-orange.svg)](#)
 [![Warranty](https://img.shields.io/badge/Trust-7--Day%20Service%20Guarantee-brightgreen.svg)](#)
 
 > **Sallah-Ha (صلّحها)** is an enterprise-grade home maintenance and skilled trades platform designed specifically for the Sudanese operational ecosystem. It transforms an informal, word-of-mouth skilled labor market into a secure, digitized, and trusted ecosystem connecting homeowners and B2B clients with verified, background-checked technicians (plumbers, electricians, HVAC/AC specialists, appliance repairmen).
+
+---
+
+## 🌐 Web Application & Live Preview
+
+The platform includes a responsive **Flutter Web Portal** supporting both homeowners and platform operations dispatchers with full Arabic RTL/LTR dialect toggling.
+
+### Running the Web Application
+```bash
+# Navigate to the Flutter project
+cd sallah_ha_flutter
+
+# Build release web bundle
+flutter build web --release
+
+# Serve locally
+cd build/web
+python3 -m http.server 8080
+```
+Then open `http://localhost:8080` in your browser.
 
 ---
 
@@ -16,7 +36,7 @@
 * 🗄️ **[Database Schema SQL Script](docs/DATABASE_SCHEMA.sql)**: Production-ready PostgreSQL 15 + PostGIS SQL script defining tables, spatial GIST indexes, enums, foreign keys, and constraints.
 * 📑 **[Database Schema Documentation](docs/DATABASE_SCHEMA.md)**: Comprehensive ERD diagrams, entity explanations, spatial proximity search queries, and escrow transaction flows.
 * 📱 **[Flutter Project Architecture](docs/FLUTTER_STRUCTURE.md)**: Feature-first Clean Architecture Flutter project design, state machines, hardware integration (audio voice notes, photo/video compression), and Sudanese Arabic localization.
-* 🏗️ **[Flutter Application Codebase](sallah_ha_flutter/)**: Modular scaffold containing `pubspec.yaml`, localization assets (`ar_SD`, `en`), main entrypoint (`lib/main.dart`), offline sync manager, and feature folders.
+* 🏗️ **[Flutter Application Codebase](sallah_ha_flutter/)**: Modular scaffold containing `pubspec.yaml`, web platform configuration (`web/index.html`), localization assets (`ar_SD`, `en`), main entrypoint (`lib/main.dart`), offline sync manager, and feature folders.
 
 ---
 
@@ -47,7 +67,7 @@ To accommodate all literacy and language levels in Sudan, users can create servi
 
 | Phase | Timeline | Major Milestones |
 | :--- | :--- | :--- |
-| **Phase 1** | Months 1–2 | System Architecture & Database Schema, Flutter Clean Architecture Scaffold, Localization (`ar_SD`/`en`). |
+| **Phase 1** | Months 1–2 | System Architecture & Database Schema, Flutter Clean Architecture & Web Scaffold, Localization (`ar_SD`/`en`). |
 | **Phase 2** | Months 3–4 | Backend REST & WebSockets, Bankak/Ocash API integration, Multi-modal upload pipeline, Core booking state machine. |
 | **Phase 3** | Month 5 | Targeted Beta Launch with 50 vetted technicians in Khartoum / Port Sudan. |
 | **Phase 4** | Month 6+ | Full Commercial Rollout, B2B Maintenance Contract Subscription module, Regional state expansion. |
@@ -64,12 +84,13 @@ To accommodate all literacy and language levels in Sudan, users can create servi
 │   ├── DATABASE_SCHEMA.md             # ERD & Database Documentation
 │   ├── DATABASE_SCHEMA.sql            # PostgreSQL 15 + PostGIS SQL Schema Script
 │   └── FLUTTER_STRUCTURE.md           # Flutter Clean Architecture Guide
-└── sallah_ha_flutter/                 # Flutter Mobile Client Source
+└── sallah_ha_flutter/                 # Flutter Mobile & Web Source
     ├── assets/
     │   └── translations/              # Localized JSON strings (ar_SD.json & en.json)
     ├── lib/
-    │   ├── main.dart                  # App Entrypoint
+    │   ├── main.dart                  # App & Web Portal Entrypoint
     │   ├── core/                      # Shared kernel (theme, network, offline sync, audio)
     │   └── features/                  # Features (auth, booking, technician, wallet, warranty, chat)
+    ├── web/                           # Web Platform Configuration (index.html, manifest)
     └── pubspec.yaml                   # Flutter Dependencies Configuration
 ```
