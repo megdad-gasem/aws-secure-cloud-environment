@@ -1,0 +1,22 @@
+{
+  "app_title": "Sallah-Ha",
+  "welcome": "Welcome to Sallah-Ha Home Services Platform",
+  "select_service": "Select required service",
+  "plumbing": "Plumbing",
+  "electrical": "Electrical",
+  "hvac_ac": "HVAC / AC Repair",
+  "appliance_repair": "Appliance Repair",
+  "carpentry": "Carpentry",
+  "describe_issue": "Describe the Issue",
+  "record_voice_note": "Record Voice Note",
+  "attach_photo_video": "Attach Photo or Video Clip",
+  "submit_booking": "Submit Request",
+  "payment_method": "Payment Method",
+  "bankak": "Bankak (Bank of Khartoum)",
+  "ocash": "Ocash",
+  "fawry": "Fawry",
+  "cod": "Cash on Delivery (COD)",
+  "escrow_notice": "Payment is held safely in escrow and only released upon job completion.",
+  "warranty_badge": "7-Day Quality Guarantee",
+  "offline_mode_warning": "You are offline. Request saved locally and will sync when connected or via SMS."
+}
